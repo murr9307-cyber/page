@@ -1,0 +1,4 @@
+const radius = 5;
+const circleArea = Math.PI * radius ** 2;
+
+console.log(Number(circleArea.toFixed(2)));
